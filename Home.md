@@ -13,3 +13,6 @@ PJFry is a library for evaluating one loop tensor integral form-factors.
 2. run `autoreconf -i` (you will need **autoconf** and **automake** programs)
 3. run `./configure && make && make install`
 4. check INSTALL file for the explanation of `./configure` parameters.
+
+---
+The wiki content is licensed under [[Creative Commons Attribution-ShareAlike License|http://creativecommons.org/licenses/by-sa/3.0/]]
