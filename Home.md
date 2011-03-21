@@ -1,5 +1,10 @@
 PJFry is a library for evaluating one loop tensor integral form-factors.
 
+##Introduction
+The algorithms in this library are based on the results of [[http://arxiv.org/abs/1009.4436]]
+
+Please cite **[[arXiv:1009.4436v3|http://arxiv.org/abs/1009.4436]] [hep-ph]** if you use PJFry in scientific publications.
+
 ##Getting Started
 
 ### Use prepackaged source
