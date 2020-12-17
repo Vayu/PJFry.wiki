@@ -1,23 +1,20 @@
 PJFry is a library for evaluating one loop tensor integral form-factors.
 
-##Introduction
+### Introduction
 The algorithms in this library are based on the results of [[http://arxiv.org/abs/1009.4436]]
 
-Please cite **[[arXiv:1009.4436v3|http://arxiv.org/abs/1009.4436]] [hep-ph]** if you use PJFry in scientific publications.
+Please cite **[[arXiv:1009.4436 [hep-ph]|http://arxiv.org/abs/1009.4436]]** if you use PJFry in scientific publications.
 
-##Getting Started
+### Getting Started
 
-### Use prepackaged source
-1. Get the packaged source code release from **Download Packages** section at [[https://github.com/Vayu/PJFry/downloads]]
-2. unpack `tar xjf pjfry-x.y.z.tar.bz2`
-2. run `./configure && make && make install`
-4. check INSTALL file for the explanation of `./configure` parameters.
+1. download the latest stable source code from the repository by `git clone git://github.com/Vayu/PJFry.git`
+2. check the INSTALL file for detailed explanations of the building procedure
+3. run `autoreconf -f -i` (you will need **autoconf** and **automake** programs)
+4. run `./configure && make && make install`
 
-### Use code repository
-1. get complete code repository by `git clone git://github.com/Vayu/PJFry.git`
-2. run `autoreconf -i` (you will need **autoconf** and **automake** programs)
-3. run `./configure && make && make install`
-4. check INSTALL file for the explanation of `./configure` parameters.
+Note: instead of the latest stable source code, you may also like to try:
+1. one of the available **Releases/Tags** at [[https://github.com/Vayu/PJFry/releases]]
+2. one of the older packaged source code releases (which you can then unpack using e.g. `tar xjf pjfry-x.y.z.tar.bz2`) from the **Download Packages** section at [[https://github.com/Vayu/PJFry/downloads]]
 
 ---
 The wiki content is licensed under [[Creative Commons Attribution-ShareAlike License|http://creativecommons.org/licenses/by-sa/3.0/]]
