@@ -7,7 +7,7 @@ Please cite **[[arXiv:1009.4436 [hep-ph]|http://arxiv.org/abs/1009.4436]]** if y
 
 ### Getting Started
 
-1. download the latest stable source code from the repository by `git clone git://github.com/Vayu/PJFry.git`
+1. download the latest stable source code from the repository by `git clone https://github.com/Vayu/PJFry.git`
 2. check the INSTALL file for detailed explanations of the building procedure
 3. run `autoreconf -f -i` (you will need **autoconf** and **automake** programs)
 4. run `./configure && make && make install`
